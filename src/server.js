@@ -1,4 +1,5 @@
 'use strict';
+// ledger-api entry point
 const minimist = require('minimist');
 const { createApp } = require('./app');
 
